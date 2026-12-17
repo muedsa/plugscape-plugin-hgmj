@@ -1,0 +1,75 @@
+{
+  "$schema": "./node_modules/@plugscape/sdk/schema/plugin.schema.json",
+  "id": "com.muedsa.plugscape.hgmj",
+  "name": "红果漫剧",
+  "description": "Plugscape 红果漫剧视频源插件",
+  "version": "1.0.0",
+  "apiVersion": "1.0",
+  "author": "MUEDSA",
+  "license": "MIT",
+  "homepage": "https://github.com/muedsa/plugscape-plugin-hgmj",
+  "entry": "main.js",
+  "capabilities": {
+    "home": true,
+    "catalog": true,
+    "search": true,
+    "globalSearch": true,
+    "danmaku": [
+      "custom"
+    ]
+  },
+  "channels": [
+    {
+      "id": "hot",
+      "title": "热播漫剧"
+    },
+    {
+      "id": "latest",
+      "title": "最新漫剧"
+    }
+  ],
+  "settings": [
+    {
+      "key": "quality",
+      "type": "select",
+      "label": "优先清晰度",
+      "default": "auto",
+      "options": [
+        {
+          "label": "自动（源逻辑）",
+          "value": "auto"
+        },
+        {
+          "label": "1080P",
+          "value": "1080"
+        },
+        {
+          "label": "720P",
+          "value": "720"
+        },
+        {
+          "label": "540P",
+          "value": "540"
+        },
+        {
+          "label": "480P",
+          "value": "480"
+        },
+        {
+          "label": "360P",
+          "value": "360"
+        }
+      ]
+    },
+    {
+      "key": "debugPlayback",
+      "type": "switch",
+      "label": "打印完整取流返回值（含内容密钥）",
+      "default": "false"
+    }
+  ],
+  "permissions": [
+    "network",
+    "storage"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "source": "hgmj__source_bwxd0.js (2026-12-16 snapshot)",
+  "texts": [
+    {
+      "text": "",
+      "sm3": "1ab21d8355cfa17f8e61194831e81a8f22bec8c728fefb747ed035eb5082aa2b",
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    {
+      "text": "abc",
+      "sm3": "66c7f0f462eeedd9d1f2d46bdc10e4e24167c4875cf2f7a2297da02b8f4ba8e0",
+      "md5": "900150983cd24fb0d6963f7d28e17f72"
+    },
+    {
+      "text": "中文-abc",
+      "sm3": "ce2e122c48cc46aef87c3fbd630bb69e9c3713e9e80e0fd6a261647e2168ac06",
+      "md5": "e9e871225acd90b73816b51447110004"
+    },
+    {
+      "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sm3": "f4bedca973227d45c5b822551d2e762d4cfb0e9af70b241452545727b5fb046f",
+      "md5": "cabe45dcc9ae5b66ba86600cca6b8ba8"
+    }
+  ],
+  "commonParams": {
+    "ids": {
+      "did": "123456789012345678",
+      "iid": "987654321098765432"
+    },
+    "nowMs": 1760000000123,
+    "expected": {
+      "iid": "987654321098765432",
+      "device_id": "123456789012345678",
+      "ac": "wifi",
+      "channel": "update_64",
+      "aid": "8662",
+      "app_name": "novelread",
+      "version_code": "73532",
+      "version_name": "7.3.5.32",
+      "device_platform": "android",
+      "os": "android",
+      "ssmix": "a",
+      "device_type": "25053RT47C",
+      "device_brand": "Redmi",
+      "language": "zh",
+      "os_api": "36",
+      "os_version": "16",
+      "manifest_version_code": "73532",
+      "resolution": "1280*2772",
+      "dpi": "520",
+      "update_version_code": "73532",
+      "host_abi": "arm64-v8a",
+      "dragon_device_type": "phone",
+      "pv_player": "73532",
+      "compliance_status": "0",
+      "need_personal_recommend": "1",
+      "player_so_load": "1",
+      "is_android_pad_screen": "0",
+      "ts": "1760000000",
+      "_rticket": "1760000000123"
+    },
+    "extraParams": {
+      "series_id": "12345678901234567",
+      "query": "测试 a!'()"
+    },
+    "query": "iid=987654321098765432&device_id=123456789012345678&ac=wifi&channel=update_64&aid=8662&app_name=novelread&version_code=73532&version_name=7.3.5.32&device_platform=android&os=android&ssmix=a&device_type=25053RT47C&device_brand=Redmi&language=zh&os_api=36&os_version=16&manifest_version_code=73532&resolution=1280*2772&dpi=520&update_version_code=73532&host_abi=arm64-v8a&dragon_device_type=phone&pv_player=73532&compliance_status=0&need_personal_recommend=1&player_so_load=1&is_android_pad_screen=0&ts=1760000000&_rticket=1760000000123&series_id=12345678901234567&query=%E6%B5%8B%E8%AF%95%20a%21%27%28%29"
+  },
+  "signedHeaders": {
+    "query": "iid=987654321098765432&device_id=123456789012345678&ac=wifi&channel=update_64&aid=8662&app_name=novelread&version_code=73532&version_name=7.3.5.32&device_platform=android&os=android&ssmix=a&device_type=25053RT47C&device_brand=Redmi&language=zh&os_api=36&os_version=16&manifest_version_code=73532&resolution=1280*2772&dpi=520&update_version_code=73532&host_abi=arm64-v8a&dragon_device_type=phone&pv_player=73532&compliance_status=0&need_personal_recommend=1&player_so_load=1&is_android_pad_screen=0&ts=1760000000&_rticket=1760000000123&series_id=12345678901234567&query=%E6%B5%8B%E8%AF%95%20a%21%27%28%29",
+    "body": "{\"series_id\":\"12345678901234567\",\"biz_param\":{\"need_all_video_definition\":true,\"source\":7}}",
+    "ids": {
+      "did": "123456789012345678",
+      "iid": "987654321098765432"
+    },
+    "random": {
+      "nowMs": 1760000000123,
+      "protoRand": 305419896,
+      "launchTime": 105,
+      "pid": 12345,
+      "hashRand": 2309737967,
+      "xmRand": 195948557,
+      "heliosRand": 124076833,
+      "xgRand": 48879,
+      "reportTime": 1760000000,
+      "processNonce": "fixed-process-nonce-123",
+      "processStarted": 1700000000000,
+      "versionName": "7.3.5.32"
+    },
+    "isGet": false,
+    "expected": {
+      "User-Agent": "com.phoenix.read/73532 (Linux; U; Android 16; zh_CN; 25053RT47C; Build/BP2A.250605.031.A3; Cronet/TTNetVersion:04657795 2026-01-23 QuicVersion:c67e9834 2025-09-08)",
+      "Accept": "application/json; charset=utf-8,application/x-protobuf",
+      "x-xs-from-web": "0",
+      "x-ss-req-ticket": "1760000000123",
+      "x-tt-request-tag": "t=0;n=0",
+      "sdk-version": "2",
+      "passport-sdk-version": "50561",
+      "x-vc-bdturing-sdk-version": "3.7.2.cn",
+      "x-ladon": "aOd4AA==",
+      "x-khronos": "1760000000",
+      "x-argus": "AHjnaA==",
+      "x-gorgon": "8404efbe40010a7ae310072f9bbe88979b7509843fd02faf52ad",
+      "x-helios": "IUNlBzIDnAxiyUxCiNXZJ+J+zll1Jn0WmuryursrwpR1rv8e",
+      "x-medusa": "A3jnaPeQuJLXrztT1lIvGFe3hnDvzQABzhVN9L0DAUKHONb9dgu1tSwqo/FGFC6ww9Kmf2HNgqv1kcrJ+0ZreppGa2UNWQFh7u0zLOm23oH9WMMvVGe2sAyDpe0mOSJ2kT2WWkeN8v01xavuhbyUGy9/CZ0N35/MsUC/Gg2MPQYw2+dDNScbsAK+hJ9AkLl8XAVW0Jw2NOScI8FS1iL+JkO81R8ycH45Lt5BmtYohuSGZAZDVtHPqzyDE6QRb3mn73zuwYAV367VY4C7QegUArOnVeX3eEfqx7DMmI9wm+UNQwiE7B1f0LaqPxrA3eqopvmcAZtFpL7K8XfEPZIXBDgO69tTniEmoE448lB+PgzCU6LNSIujc7mCc8ek1l/v7EF3uakdStTgc3wRC1JheZ4gUGiCMXglX6wGRLoQqHlp+APTqapxmP8UGHxPxRAu1E/aDpbQw8S+uBi/UTh2Ulxa6AP9jWP1b/z71pOyU2Gmz/o+tIu6rfrhJ9mV0SQJ9qCle7boteNvnhT5aS8NIcQV4jmeKaj5zVE7qGjgAfpbDxQAU1j7oLYJ8o4XR8/7lAEcVB0VwMKXzhprHc4uT6oXtoovpqcdNmpKWjXTfvYHNmEwoEAnuSydXG/e7Nw7GnRVBBFizDR6qzdN+VZwXvkOB0lxFvKClbnqpTsYtLqCIS/7nNsR2HboqZ71bpM3280auCCHwz04199+mpgsM6Qgka84WlSwPFqaq6EfJqsUSIrReMCx/Jr2dp014PKT3S+nK4aHRtlXN0N8kGsX13A45HYbZNKd9cW8e+9HEQ//D8DOId3euCbyz1myF369vG3+KBCYeEK5H1m5XyqErtTuJ9fjLGBecV2DPUFOhUq8OfEbPtfBeBNQusfsnEgEniaQm6t4FdfOmg0j4dewm3d6RaBrfBMlJ+/4ZMxeUmgacd1m8xyYiddf91ummthTZnegBnrXf45Ee99bJIG8kPbs6VjRMI8RPp8H2fDY//qn2P/756uJ",
+      "Content-Type": "application/json; charset=UTF-8",
+      "x-ss-stub": "1C616260FD78A908E704B669B9A90E6A"
+    }
+  },
+  "core": {
+    "query": "iid=987654321098765432&device_id=123456789012345678&ac=wifi&channel=update_64&aid=8662&app_name=novelread&version_code=73532&version_name=7.3.5.32&device_platform=android&os=android&ssmix=a&device_type=25053RT47C&device_brand=Redmi&language=zh&os_api=36&os_version=16&manifest_version_code=73532&resolution=1280*2772&dpi=520&update_version_code=73532&host_abi=arm64-v8a&dragon_device_type=phone&pv_player=73532&compliance_status=0&need_personal_recommend=1&player_so_load=1&is_android_pad_screen=0&ts=1760000000&_rticket=1760000000123&series_id=12345678901234567&query=%E6%B5%8B%E8%AF%95%20a%21%27%28%29",
+    "body": "{\"series_id\":\"12345678901234567\",\"biz_param\":{\"need_all_video_definition\":true,\"source\":7}}",
+    "khronos": 1760000000,
+    "querySm3": "9de7bdec517b0d2dc4ff899856c3a3d3887e053d073471c402b984b330abff3c",
+    "bodyMd5": "1c616260fd78a908e704b669b9a90e6a",
+    "tsBytes": "0078e768",
+    "f13": "0292a9f39f6049f7054ff5bc04661989d7071643",
+    "f13Branch": 2,
+    "branchOfQuery": 2,
+    "gorgon": "8404efbe40010a7ae310072f9bbe88979b7509843fd02faf52ad",
+    "helios": "IUNlBzIDnAxiyUxCiNXZJ+J+zll1Jn0WmuryursrwpR1rv8e",
+    "medusa": "A3jnaPeQuJLXrztT1lIvGFe3hnDvzQABzhVN9L0DAUKHONb9dgu1tSwqo/FGFC6ww9Kmf2HNgqv1kcrJ+0ZreppGa2UNWQFh7u0zLOm23oH9WMMvVGe2sAyDpe0mOSJ2kT2WWkeN8v01xavuhbyUGy9/CZ0N35/MsUC/Gg2MPQYw2+dDNScbsAK+hJ9AkLl8XAVW0Jw2NOScI8FS1iL+JkO81R8ycH45Lt5BmtYohuSGZAZDVtHPqzyDE6QRb3mn73zuwYAV367VY4C7QegUArOnVeX3eEfqx7DMmI9wm+UNQwiE7B1f0LaqPxrA3eqopvmcAZtFpL7K8XfEPZIXBDgO69tTniEmoE448lB+PgzCU6LNSIujc7mCc8ek1l/v7EF3uakdStTgc3wRC1JheZ4gUGiCMXglX6wGRLoQqHlp+APTqapxmP8UGHxPxRAu1E/aDpbQw8S+uBi/UTh2Ulxa6AP9jWP1b/z71pOyU2Gmz/o+tIu6rfrhJ9mV0SQJ9qCle7boteNvnhT5aS8NIcQV4jmeKaj5zVE7qGjgAfpbDxQAU1j7oLYJ8o4XR8/7lAEcVB0VwMKXzhprHc4uT6oXtoovpqcdNmpKWjXTfvYHNmEwoEAnuSydXG/e7Nw7GnRVBBFizDR6qzdN+VZwXvkOB0lxFvKClbnqpTsYtLqCIS/7nNsR2HboqZ71bpM3280auCCHwz04199+mpgsM6Qgka84WlSwPFqaq6EfJqsUSIrReMCx/Jr2dp014PKT3S+nK4aHRtlXN0N8kGsX13A45HYbZNKd9cW8e+9HEQ//D8DOId3euCbyz1myF369vG3+KBCYeEK5H1m5XyqErtTuJ9fjLGBecV2DPUFOhUq8OfEbPtfBeBNQusfsnEgEniaQm6t4FdfOmg0j4dewm3d6RaBrfBMlJ+/4ZMxeUmgacd1m8xyYiddf91ummthTZnegBnrXf45Ee99bJIG8kPbs6VjRMI8RPp8H2fDY//qn2P/756uJ"
+  },
+  "branchVectors": [
+    {
+      "khronos": 1760000000,
+      "branch": 0,
+      "querySm3": "c750de62f7b91ffe2a520e5223f3954e87ce95397a4ce5b2370b68718dae89bc",
+      "bodyMd5": "841a2d689ad86bd1611447453c22c6fc",
+      "tsBytes": "0078e768",
+      "expected": "3ac1efd04c3d3980fb0ad3b710fde6a2942e97dd"
+    },
+    {
+      "khronos": 1759999999,
+      "branch": 1,
+      "querySm3": "c750de62f7b91ffe2a520e5223f3954e87ce95397a4ce5b2370b68718dae89bc",
+      "bodyMd5": "841a2d689ad86bd1611447453c22c6fc",
+      "tsBytes": "ff77e768",
+      "expected": "c750de62f7b91ffe2a520e5223f3954e841a2d689ad86bd1611447453c22c6fc0ffe3296"
+    },
+    {
+      "khronos": 1759999996,
+      "branch": 2,
+      "querySm3": "c750de62f7b91ffe2a520e5223f3954e87ce95397a4ce5b2370b68718dae89bc",
+      "bodyMd5": "841a2d689ad86bd1611447453c22c6fc",
+      "tsBytes": "fc77e768",
+      "expected": "0c7cebd28e9e189a04b58eb0610636c05fe67afb"
+    }
+  ],
+  "aesVectors": [
+    {
+      "khronos": 1760000000,
+      "data": "0b30557a9fc4e90e33587da2c7ec11365b80a5caef14395e83a8cdf2173c6186abd0f51a3f6489aed3f81d42678cb1d6fb20456a8fb4d9fe23486d92b7dc01264b7095badf04294e7398bde2072c51769bc0e50a2f54799ec3e80d32577ca1c6eb10355a7fa4c9ee13385d82a7ccf1163b6085aacff4193e6388add2f71c41668bb0d5fa1f44698eb3d8fd22476c91b6db00254a6f94b9de03284d7297bce1062b50759abfe4092e53789dc2e70c31567ba0c5ea0f34597ea3c8ed12375c81a6cbf0153a5f84a9cef3183d6287acd1f61b40658aafd4f91e43688db2d7fc21466b90b5daff24496e93b8dd02274c7196bbe0052a4f7499bee3082d52779cc1e60b30557a",
+      "iv": "1fe109a4125283f418de9e051a969e12",
+      "expected": "7d2b70556a97c4e98e33587db2c7ec10367bc0a5caef16385ea3a8cdf21f3c6186ab90f10a3766892ed3f81942678eb056fb60457a87b6d8fe23086d82bfdc01266b7091bad70428ce53d8b9f2072c5176bbc0e10a2756789ee3a809325f7ea1c6cb50354a7fa6c96e13385992a7cef0963b2081bacff618be43c8a9d2f71e41e68bb0d5ea1f44698eb3d8f922476e9036db00214a6794b9de23284d729fbce0060b10719abfe6092e533899d2ef0e30d65be0c1fa0f36587e8388ed12375e8126ebb0153a5786a94ed3183d6287acd0f61b00658aafd6f81e636889a2dffe20464b90b5caf724496eb3f8d902274c7196bba0013a477699bee3082d52779cc1e60b30557a"
+    },
+    {
+      "khronos": 1760000001,
+      "data": "0b30557a9fc4e90e33587da2c7ec11365b80a5caef14395e83a8cdf2173c6186abd0f51a3f6489aed3f81d42678cb1d6fb20456a8fb4d9fe23486d92b7dc01264b7095badf04294e7398bde2072c51769bc0e50a2f54799ec3e80d32577ca1c6eb10355a7fa4c9ee13385d82a7ccf1163b6085aacff4193e6388add2f71c41668bb0d5fa1f44698eb3d8fd22476c91b6db00254a6f94b9de03284d7297bce1062b50759abfe4092e53789dc2e70c31567ba0c5ea0f34597ea3c8ed12375c81a6cbf0153a5f84a9cef3183d6287acd1f61b40658aafd4f91e43688db2d7fc21466b90b5daff24496e93b8dd02274c7196bbe0052a4f7499bee3082d52779cc1e60b30557a",
+      "iv": "1fe109a4125283f418de9e051a969e12",
+      "expected": "d02b30516a9fc6e80e13587db2cfee11b65b80a1daef1439dea3e8cdf2173e60068bd0f51a3f6688aef3b81d526f8eb056db60417a87b6d8fe23086982b7dc01a66b7091aad70628ce73d8bdf20f2e51f69b80e50a2756791ec3e80d32577ca146cb50354a7fa6c8ee13785992a7cef1163b2081bacff6193e63c8a9d2f71c40e6abf0d5fa1744698eb398fd224f6c91b6fb40215a6794b8de0328497297bee0062b10719ab7e4082e53389dd2e70c30567ba0c1ea0f3459fe8388e902375c8026cbf0113a5f84a84ef3183d6287acd0761b00659aa7d6f81e636889a2d7fe21464bd0b1caf72449ee93f8dd022f4e7196bbe0053a4f74993ee3082d52779cc1e60b30557a"
+    },
+    {
+      "khronos": 1760000002,
+      "data": "0b30557a9fc4e90e33587da2c7ec11365b80a5caef14395e83a8cdf2173c6186abd0f51a3f6489aed3f81d42678cb1d6fb20456a8fb4d9fe23486d92b7dc01264b7095badf04294e7398bde2072c51769bc0e50a2f54799ec3e80d32577ca1c6eb10355a7fa4c9ee13385d82a7ccf1163b6085aacff4193e6388add2f71c41668bb0d5fa1f44698eb3d8fd22476c91b6db00254a6f94b9de03284d7297bce1062b50759abfe4092e53789dc2e70c31567ba0c5ea0f34597ea3c8ed12375c81a6cbf0153a5f84a9cef3183d6287acd1f61b40658aafd4f91e43688db2d7fc21466b90b5daff24496e93b8dd02274c7196bbe0052a4f7499bee3082d52779cc1e60b30557a",
+      "iv": "1fe109a4125283f418de9e051a969e12",
+      "expected": "1b2b30517a9fc4e98e135879a2c7ec10b65b80a5cae71438de83e8cde21f3c6006ab90f50a376689aef3b819426f8cb156fb60457a87b4d97e23086992b7dc01266b7091bad70628ce5398b9f2072c50f6bb80e11a2756781ee3e80d22577ca0c6eb50315a77a6c8ee13785992afccf1163b2081aacff6183e63c8a9d2f71c40e6abb0d1ea1744680eb398f9224f6e90b6fb40255a6f96b9de23684d629fbce0860b50758abfe6082e53389dc2ef0e30d65be0c1fa0f3458fe83c8e902375c8126cbb0113a5f86a8cef31839628facd0f63b00659aafd6f91e43688db2d7fc20c66b90b5caf726496eb3b8d9022f4c7016bba0053a4774983ee3082d52779cc1e60b30557a"
+    },
+    {
+      "khronos": 1760000003,
+      "data": "0b30557a9fc4e90e33587da2c7ec11365b80a5caef14395e83a8cdf2173c6186abd0f51a3f6489aed3f81d42678cb1d6fb20456a8fb4d9fe23486d92b7dc01264b7095badf04294e7398bde2072c51769bc0e50a2f54799ec3e80d32577ca1c6eb10355a7fa4c9ee13385d82a7ccf1163b6085aacff4193e6388add2f71c41668bb0d5fa1f44698eb3d8fd22476c91b6db00254a6f94b9de03284d7297bce1062b50759abfe4092e53789dc2e70c31567ba0c5ea0f34597ea3c8ed12375c81a6cbf0153a5f84a9cef3183d6287acd1f61b40658aafd4f91e43688db2d7fc21466b90b5daff24496e93b8dd02274c7196bbe0052a4f7499bee3082d52779cc1e60b30557a",
+      "iv": "1fe109a4125283f418de9e051a969e12",
+      "expected": "0c0b70517a9fc4e98e33187db2c7ec11367bc0a1daef1639dea3e8cdf21f3c60068b90f50a3f6489aed3b81d426f8eb1d6db60457a8fb6d8fe23086d92bfdc00a64b3091aadf06284e5398bdf20f2c5176bbc0e11a2f54781ec3e80d325f7ca0c6eb50314a7fa6c8ee13785982afcef0161b2081bacff4183e6388a9c2ff1e4066abb0d1fa1746690eb398fd32476c9036db40255a6794b9de0328497297bce1060b10759ab7e409ae73789dd2e70c30d65be0c1fa0734587e83c8e9023f5c8126ebf0113a5786a84ed3183d628faed0f61b00659aafd6f99e43688db2dffe21c66b90b5daf72648eeb3f8d9122f4e70169be0052a4f7699bee3082d52779cc1e60b30557a"
+    }
+  ]
+}

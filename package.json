@@ -1,0 +1,44 @@
+{
+  "name": "plugscape-plugin-hgmj",
+  "version": "1.0.0",
+  "description": "Plugscape 红果漫剧视频源插件",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/build.mjs && node scripts/package.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "tsc -p tsconfig.json && vitest run && node scripts/build.mjs",
+    "format:check": "biome format .",
+    "lint:check": "biome check .",
+    "format": "biome format --write .",
+    "lint": "biome check --write ."
+  },
+  "keywords": [
+    "plugscape",
+    "plugscape-plugin"
+  ],
+  "author": "MUEDSA",
+  "license": "MIT",
+  "dependencies": {
+    "@plugscape/sdk": "npm:@muedsa/plugscape-sdk@3.6.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@plugscape/testing": "npm:@muedsa/plugscape-testing@3.6.0",
+    "@types/node": "^26.6.12",
+    "archiver": "8.0.0",
+    "esbuild": "0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "5.1.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0"
+}
